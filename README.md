@@ -30,4 +30,6 @@ See `scripts/README.md` for the tools and their flags.
 - `templates/` — episode brief, series bible, lines schema/example, cast voices, character spec, YouTube text
 - `scripts/` — TTS, batching, Deepgram word checks, final-video verification, delivery check, usage guard
 
-Note: the animation toolkit itself (`house/`) is not included; `references/toolkit-architecture.md` explains how to build or adapt one.
+## Starter animation toolkit
+
+The toolkit used for the original series lives in its own repo: **[bhuter-golpo-house-kit](https://github.com/saifulbabo67646/bhuter-golpo-house-kit)** (Python + cairo, 2-D vector, full-body rigs in every view, lip-sync, sets, lighting, synth sound, shot-list renderer). Clone it next to your episode folders as `house/`, or use `references/toolkit-architecture.md` to build or adapt one for a different look.
