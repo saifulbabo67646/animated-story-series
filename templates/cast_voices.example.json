@@ -1,0 +1,22 @@
+{
+  "narrator": {
+    "voice": "Aoede",
+    "style": "a 40-year-old Bengali woman, now a mother in town, telling her children a ghost story from her own childhood at bedtime; warm low intimate voice with a wry smile in it, calm and measured, drops to a hush for the scary parts, never theatrical, native colloquial West Bengal Bengali pronunciation"
+  },
+  "mira": {
+    "voice": "Zephyr",
+    "style": "a 10-year-old Bengali village girl, quick sharp talkative little girl's voice before puberty, natural not theatrical, native colloquial West Bengal Bengali"
+  },
+  "father": {
+    "voice": "Iapetus",
+    "style": "a 38-year-old Bengali village schoolteacher and father, calm educated baritone, gently amused, later shaken, natural not theatrical, native colloquial West Bengal Bengali"
+  },
+  "grandmother": {
+    "voice": "Gacrux",
+    "style": "a frail 70-year-old Bengali village grandmother, thin dry aged voice, slow, slightly trembling, with iron under the frailty, native colloquial West Bengal Bengali"
+  },
+  "tall_one": {
+    "voice": "Enceladus",
+    "style": "an unseen marsh spirit whispering right behind the listener: slow, wet, breathy whisper, drawn-out vowels, patient and calm, never angry, never loud, native colloquial village Bengali"
+  }
+}

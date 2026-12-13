@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "lines.json: every spoken line of one episode, in play order",
+  "description": "The contract between the script, the voice tools, the lip-sync, the subtitles and the verification gates. The array order is the play order. Text holds only what is spoken: no stage directions, no speaker names, no digits. The spoken-text field is `text_<language code>` (the production used `text_bn`); the scripts also accept a plain `text`. Check a file with scripts/lines_check.py, which also enforces the word limit and the no-digits rule.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": ["id", "speaker", "style", "pause_after"],
+    "$comment": "minProperties 5 = the four required fields plus at least one text field (text or text_<lang>).",
+    "minProperties": 5,
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9_]+$",
+        "description": "Unique, stable, sortable; names the take file <id>.wav. Convention: s<scene>_l<line>, e.g. s03_l07. Recommendation: never renumber after voices exist; add s03_l07b instead."
+      },
+      "speaker": {
+        "type": "string",
+        "pattern": "^[a-z0-9_]+$",
+        "description": "Key into cast_voices.json. One key per voice, so an older self with another voice is another speaker."
+      },
+      "style": {
+        "type": "string",
+        "minLength": 3,
+        "description": "Direction for this one line, in English, as you would tell an actor: who is speaking in a few words, the emotion, pace and volume. It is sent to the voice model with the line and is never spoken."
+      },
+      "text": {
+        "type": "string",
+        "description": "The spoken words in the episode's language, when you do not use text_<lang>."
+      },
+      "pause_after": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 5,
+        "description": "Seconds of silence after the line. Production range: 0.2-0.9 normally, 1.0-1.4 only on a few dread beats; long pauses add up to minutes."
+      },
+      "fx": {
+        "type": "string",
+        "description": "Optional name of a voice effect the mixer applies to this line (ghost, phone, radio, memory ...). Optional extension: the production kept effects in cast.json `post_fx` and the episode code."
+      },
+      "replay_of": {
+        "type": "string",
+        "description": "Optional id of an earlier line whose take is reused (a rule remembered in the cold open). Optional extension: the production handled replays in the episode code."
+      }
+    },
+    "patternProperties": {
+      "^text_[a-z]{2,3}$": {
+        "type": "string",
+        "minLength": 1,
+        "description": "text_<language code>. The episode's language holds the spoken words (<= 25 words; numbers and years written as words; an ellipsis … marks a held pause). Other languages hold subtitle translations."
+      }
+    },
+    "additionalProperties": true
+  }
+}

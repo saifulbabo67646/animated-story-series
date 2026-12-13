@@ -1,0 +1,8 @@
+[
+  {"id": "s01_l01", "speaker": "narrator", "style": "Woman, low and hushed, slow; setting the night, a beat between fragments.", "text_bn": "মাঘ মাসের রাত। চাঁদের আলোয় বাঁশবনের রাস্তা। বাবার সাইকেলের সামনের রডে বসে আমি।", "text_en": "A winter night. Moonlight on the road by the bamboo. Me on the front bar of my father's bicycle.", "pause_after": 0.5},
+  {"id": "s01_l02", "speaker": "narrator", "style": "Woman, low, tension creeping in.", "text_bn": "হঠাৎ সাইকেলটা ভারী হয়ে গেল।", "text_en": "Suddenly the bicycle turned heavy.", "pause_after": 0.4},
+  {"id": "s01_l03", "speaker": "mira", "style": "Ten-year-old girl, a tight frightened whisper.", "text_bn": "বাবা… পিছনে কে বসল?", "text_en": "Father… who just sat down behind us?", "pause_after": 0.8},
+  {"id": "s01_l04", "speaker": "father", "style": "Calm schoolteacher, gently amused, not looking back.", "text_bn": "কেউ না রে। হাওয়া উঠেছে, তাই ভারী লাগছে।", "text_en": "Nobody. The wind is up, that is all.", "pause_after": 0.5},
+  {"id": "s01_l05", "speaker": "narrator", "style": "Woman, almost a whisper, very precise; count slowly.", "text_bn": "রাস্তায় তাকালাম। ছায়া গুনলাম। এক… দুই… তিন।", "text_en": "I looked at the road and counted the shadows. One… two… three.", "pause_after": 1.2},
+  {"id": "s01_l06", "speaker": "narrator", "style": "Woman, hushed, final; the hook line.", "text_bn": "উনিশশো ছিয়ানব্বইয়ের সেই রাতে সাইকেলে ছিলাম দু'জন। ছায়া পড়েছিল… তিনজনের।", "text_en": "That night in nineteen ninety-six there were two of us on the bicycle. There were three shadows.", "pause_after": 1.0}
+]
