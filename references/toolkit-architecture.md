@@ -1,6 +1,6 @@
 # The toolkit ("house kit"): architecture, APIs, starting a new one, extending it safely
 
-> Starter kit: the real toolkit described here is published at https://github.com/saifulbabo67646/bhuter-golpo-house-kit — clone it as `house/` next to your episode folders to start from working code.
+> Starter kit: the real toolkit described here is published at https://github.com/saifulbabo67646/bhuter-golpo-house-kit — clone it and copy its `house/` folder next to your episode folders to start from working code.
 
 A series is made with one reusable toolkit that grows by a module per episode. This file describes the kit
 that made the eight-episode series (`house/`, about 21,000 lines of Python: pycairo + numpy + Pillow + scipy,
